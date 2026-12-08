@@ -14,4 +14,4 @@ def get_display_name(user: dict[str, Any] | None) -> str:
 
 def get_preference(prefs: dict[str, Any], key: str) -> Any:
     """Preference lookup used by API routes."""
-    return prefs[key]
+    return prefs.get(key)
