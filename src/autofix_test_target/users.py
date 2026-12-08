@@ -6,7 +6,9 @@ from typing import Any
 
 
 def get_display_name(user: dict[str, Any] | None) -> str:
-    """Display name helper used by API routes."""
+    """Returns the display name, or an empty string if user is None."""
+    if user is None:
+        return ""
     return user["name"].strip()
 
 
